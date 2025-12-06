@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="https://www.google.com/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://www.raviathsweets.com/</loc>
+    <image:image>
+      <image:loc>https://www.raviathsweets.com/assets/images/hero/hero-four_img1.png</image:loc>
+      <image:title>Authentic South Indian sweets from Raviath Sweet Palace Kilakarai</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.raviathsweets.com/assets/images/about/about-6.png</image:loc>
+      <image:title>Heritage sweet preparations at Raviath Sweet Palace since 1875</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.raviathsweets.com/gallery.html</loc>
+    <image:image>
+      <image:loc>https://www.raviathsweets.com/assets/images/gallery/raviath-sweet-palace-06.png</image:loc>
+      <image:title>Traditional South Indian sweets freshly prepared at Raviath Sweet Palace</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.raviathsweets.com/assets/images/gallery/raviath-sweet-palace-07.png</image:loc>
+      <image:title>Handmade sweets crafted with heritage recipes at Raviath Sweet Palace</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.raviathsweets.com/assets/images/gallery/raviath-sweet-palace-09.png</image:loc>
+      <image:title>Authentic Kilakarai sweet making tradition</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.raviathsweets.com/Menu.html</loc>
+    <image:image>
+      <image:loc>https://www.raviathsweets.com/assets/images/home-beef/about/food1.jpg</image:loc>
+      <image:title>Fresh South Indian sweets available for online order</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.raviathsweets.com/assets/images/home-beef/about/food2.png</image:loc>
+      <image:title>Traditional South Indian sweet selection from Raviath Sweet Palace</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.raviathsweets.com/contact.html</loc>
+    <image:image>
+      <image:loc>https://www.raviathsweets.com/assets/images/gallery/contact-1.png</image:loc>
+      <image:title>Customer support at Raviath Sweet Palace for online sweet orders</image:title>
+    </image:image>
+  </url>
+
+</urlset>

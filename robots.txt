@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin/
+Disallow: /config/
+Disallow: /temp/
+
+Sitemap: https://www.raviathsweets.com/sitemap.xml
+Sitemap: https://www.raviathsweets.com/image-sitemap.xml

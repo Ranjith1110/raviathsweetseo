@@ -1,0 +1,23 @@
+/* TEAM */
+Site Name: Raviath Sweet Palace
+Established: 1875
+Location: Kilakarai, Tamil Nadu, India
+Industry: Traditional South Indian Sweets & Snacks
+Website: https://www.raviathsweets.com
+
+/* OWNER */
+Business Name: Raviath Sweet Palace
+Head Office: 18/127 V.S. Salai, Kilakarai, Tamil Nadu – 623517
+Phone: +91-99423 20350
+Instagram: https://www.instagram.com/raviath.sweets/
+Facebook: https://www.facebook.com/KilakaraiRaviathSweets9787920785/
+YouTube: https://www.youtube.com/@Raviath-Sweets
+
+Developer: Ranjith (Vigilixhub)
+Website: http://vigilixhub.in/
+Role: SEO Optimization
+Technologies Used: HTML5, CSS3, JavaScript, Bootstrap, SEO Schema, Open Graph, Image Optimization
+Project Year: 2025
+
+/* THANK YOU */
+Thanks for visiting our website and supporting authentic South Indian heritage sweets.
