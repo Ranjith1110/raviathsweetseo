@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Transmission: XZ-π.143</title>
+  <style>
+    body {
+      background: #000;
+      color: #00ff9f;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 14px;
+      margin: 0;
+      padding: 20px;
+      overflow: hidden;
+    }
+
+    #matrix {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: -1;
+      width: 100%;
+      height: 100%;
+      background: black;
+      overflow: hidden;
+    }
+
+    canvas {
+      display: block;
+    }
+
+    #decryptBox {
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    img {
+      margin-top: 20px;
+      max-width: 300px;
+      border: 2px solid #00ff9f;
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+  <canvas id="matrix"></canvas>
+  <div id="decryptBox">Initializing transmission protocol . . .</div>
+  <img id="hiddenImg"
+    src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIy" />
+
+  <script>
+    (function () {
+      const t = document.getElementById('decryptBox');
+      const img = document.getElementById('hiddenImg');
+
+      const raw = [
+        ">>> TRACE: signal ∑_link=14A3#X.start",
+        ">>> LOADING :: neural array",
+        ">>> handshake.. sync(true).. ✓",
+        ">>> AUTH: φ-code fractal locked: Decompiling...",
+        ">>> Parsing layers: ∞",
+        ">>> Translation Matrix Enabled",
+        "",
+        "[Layer 01] decrypting emotional payload...",
+        "[Layer 02] decoding: [[101001]] => [[I]]",
+        "[Layer 03] decoding: [[1100001]] => [[a]]",
+        "[Layer 04] decoding: [[1101101]] => [[m]]",
+        "[Layer 05] decoding: [[100000]] => [[ ]]",
+        "[Layer 06] decoding: [[1101001]] => [[i]]",
+        "[Layer 07] decoding: [[1101110]] => [[n]]",
+        "[Layer 08] decoding: [[100000]] => [[ ]]",
+        "[Layer 09] decoding: [[1101100]] => [[l]]",
+        "[Layer 10] decoding: [[1101111]] => [[o]]",
+        "[Layer 11] decoding: [[1110110]] => [[v]]",
+        "[Layer 12] decoding: [[1100101]] => [[e]]",
+        "[Layer 13] decoding: [[100000]] => [[ ]]",
+        "[Layer 14] decoding: [[1110111]] => [[w]]",
+        "[Layer 15] decoding: [[1101001]] => [[i]]",
+        "[Layer 16] decoding: [[1110100]] => [[t]]",
+        "[Layer 17] decoding: [[1101000]] => [[h]]",
+        "[Layer 18] decoding: [[100000]] => [[ ]]",
+        "[Layer 19] decoding: [[1111001]] => [[y]]",
+        "[Layer 20] decoding: [[1101111]] => [[o]]",
+        "[Layer 21] decoding: [[1110101]] => [[u]]",
+        "[Layer 22] ...emotional kernel validated",
+        "[Layer 23] Executing payload...",
+        "",
+        "'I am in love with you, and here is my photo — you can know more about me with this image. This is me.'"
+      ];
+
+      let i = 0;
+      function showLines() {
+        if (i < raw.length) {
+          t.innerHTML += "\n" + raw[i++];
+          setTimeout(showLines, 250);
+        } else {
+          img.style.display = "block";
+        }
+      }
+
+      showLines();
+    })();
+  </script>
+
+  <script>
+    // Matrix Background Animation
+    const canvas = document.getElementById('matrix');
+    const ctx = canvas.getContext('2d');
+    canvas.height = window.innerHeight;
+    canvas.width = window.innerWidth;
+    const letters = "01";
+    const fontSize = 14;
+    const columns = canvas.width / fontSize;
+    const drops = [];
+    for (let x = 0; x < columns; x++) drops[x] = 1;
+
+    function draw() {
+      ctx.fillStyle = "rgba(0, 0, 0, 0.05)";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.fillStyle = "#00ff9f";
+      ctx.font = fontSize + "px monospace";
+      for (let i = 0; i < drops.length; i++) {
+        const text = letters[Math.floor(Math.random() * letters.length)];
+        ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+        if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+          drops[i] = 0;
+        }
+        drops[i]++;
+      }
+    }
+
+    setInterval(draw, 33);
+  </script>
+</body>
+
+</html>
