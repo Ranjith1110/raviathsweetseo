@@ -1431,8 +1431,8 @@ ul.slick-dots li.slick-active button {
   text-transform: uppercase;
 }
 .hero-wrapper-four .hero-content h1 {
-  font-size: 115px;
-  line-height: 130px;
+  font-size: 85px !important;
+  line-height: 90px !important;
   text-transform: capitalize;
   margin-bottom: 20px;
 }
